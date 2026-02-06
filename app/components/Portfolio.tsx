@@ -42,7 +42,7 @@ const projects = [
 ];
 
 const certificates = [
-  { title: "JavaScript certification", issuer: "Coursera", url: "#", date: "June 2024", icon: "🎓" },
+  { title: "JavaScript certification", issuer: "HackerRank", url: "#", date: "June 2024", icon: "🎓" },
   { title: "React Developer Certification", issuer: "Udemy", url: "#", date: "Dec 2023", icon: "⚛️" },
   { title: "AWS Solutions Architect", issuer: "Amazon", url: "#", date: "Aug 2023", icon: "☁️" },
 ];
